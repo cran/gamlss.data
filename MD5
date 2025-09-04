@@ -1,8 +1,9 @@
-8dc096ad093671579ddd1ce7733ae4c4 *DESCRIPTION
+3acd4dbf29ee1561e8b5885f6dc04142 *DESCRIPTION
 817519652439f2feccf94ac2168a2911 *NAMESPACE
+00e3e252070902f65cc791ed3f445959 *NEWS.md
 9eaf7fed01d2868274083e9b1f6af1b2 *R/computer.R
-5ea5dba6496ef61e62b0861239b71ec2 *README.md
-8faf250d78a120ba4c7ea2186efddd24 *build/partial.rdb
+fc22af2398703897b1d324fdd89bb6c7 *README.md
+1bf18d9c216b8d95033f0bd2fe2906b2 *build/partial.rdb
 5bf4bf0d955a356c1f8b68476bfb55ce *data/CD4.rda
 8fed5cbaee220494091db74558bb2f52 *data/InfMort.RData
 c55db94ea4a7a5d908ccf42d38dd7f00 *data/LGAclaims.rda
@@ -52,7 +53,7 @@ e62ddba2ae216e4aa2cd7e0d57e6ebd8 *data/sleep.RData
 bc2a0f71bddbe417c622511a7e873f7b *data/stylo.rda
 6ddd2a7d5f2c8ad98580b11f0b1bd9e5 *data/tensile.rda
 35df6e498ea1073055916267c984b096 *data/tidal.RData
-0701ccf95cbe3cd4ddc6909865d786da *data/trd.RData
+6ed70caf2e3d97f6cfe373b0a985ca70 *data/triceps.rda
 91355170c32367a90035b8121883059c *data/tse.rda
 cd27304486bd6bf850e6f6866ad19478 *data/ultra.RData
 0a6186c16cbddbef563a99334d687a45 *data/usair.rda
@@ -103,7 +104,7 @@ e6fbbd293a0d49c9e2e03cc50075a45c *man/respInf.Rd
 c8c4550e973467c1c620a621bf3ef682 *man/stylo.Rd
 10088128315e51813e55b063f0e796aa *man/tensile.Rd
 450afa401d0bc180fa8a2a4e548252ba *man/tidal.Rd
-acb582215209f7ac8de1bb5af021839c *man/trd.Rd
+c44df7e97b37fcda66f740ad133de80d *man/triceps.Rd
 0ece4e916f8f3606ce06ce9c6c2c0439 *man/tse.Rd
 445435225855a863c523000aead019be *man/ultra.Rd
 67a5110e8b48358f658fc5df694ed56f *man/usair.Rd
